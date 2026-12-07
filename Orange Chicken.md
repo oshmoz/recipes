@@ -1,29 +1,91 @@
-# Orange Chicken
+## **Triple the sauce** 
 
-Created: December 24, 2020 3:11 PM
+Find Joshua better tampura
 
-[Adam Ragusea](https://youtu.be/zc63e7ZKUrg)
+## 
 
-### Ingredients
+## **Ingredients**
 
-- 1 crown of broccoli, cut into florets
-- Water (for steaming and shocking broccoli)
-- 1 lb boneless, skinless chicken thighs, cut into large chunks
-- Salt, to taste
-- Cornstarch, for coating chicken
-- Avocado oil (or any high-heat oil)
-- 3 cloves garlic, minced
-- 1-inch piece ginger, minced
-- Zest of 1 orange
-- Juice of 1 large orange (or 2 smaller ones)
-- Soy sauce, to taste (approximately 1/4 cup)
-- Rice vinegar, to taste (approximately 2 tbsp)
-- 1/4 cup granulated sugar
-- Red chili flakes, to taste
+for 8 servings
 
-### Instructions
+**Chicken**
 
-1. Steam Broccoli: Heat a large, hot 12-inch pan over medium-high heat. Add a film of water and the broccoli florets. Cover (loosely) and steam for about 5 minutes until just fork-tender. Remove the broccoli and transfer to a bowl. Shock with cold running water to stop cooking and set aside.
-2. Prepare Chicken: Season the chicken chunks with salt. Coat the chicken pieces with cornstarch until they are not wet or sticky. Heat the pan again with a generous film of avocado oil. Add the chicken pieces to the pan, making sure not to overcrowd. Let them form a crust before nudging to prevent sticking. Stir-fry until golden and crispy.
-3. Prepare Aromatics: While the chicken is cooking, mince the garlic and ginger. Zest the orange and set aside. Make the Sauce: Once the chicken is cooked, add the minced garlic and ginger. Stir-fry for about a minute. Deglaze the pan with soy sauce, rice vinegar, and orange juice. Add the granulated sugar and stir well. Return the broccoli to the pan and stir to combine. The moisture from the broccoli will help prevent the sauce from burning. Adjust seasoning with more soy sauce and vinegar if needed. Scatter a bit of cornstarch over the dish and stir aggressively to thicken the sauce.
-4. Finish and Serve: Add red chili flakes and orange zest, then turn off the heat. Give the dish a final stir after cleaning up to prevent the zest from becoming bitter. Serve hot and enjoy!
+- 2 lb boneless, skinless chicken thighs
+
+  1 tablespoon salt
+
+  1 teaspoon white pepper
+
+  1 cup cornstarch
+
+  3 cups flour
+
+  1 egg
+
+  1 ½ cups water
+
+  2 tablespoons oil
+
+  6 cups oil, for frying
+
+**Orange Sauce**
+
+- 1 tablespoon oil
+
+  ¼ teaspoon chili flake
+
+  1 tablespoon garlic, minced
+
+  ½ teaspoon ginger, minced
+
+  ¼ cup sugar
+
+  ¼ cup brown sugar
+
+  ¼ cup orange juice
+
+  ¼ cup white distilled vinegar
+
+  2 tablespoons soy sauce
+
+  2 tablespoons water
+
+  2 tablespoons cornstarch
+
+  1 teaspoon sesame oil
+
+## **Preparation**
+
+- On a cutting board, cut chicken into 1x1-inch (2x2-cm) cubes and set aside.
+
+  In a medium mixing bowl, combine salt, white pepper, cornstarch, and flour. Whisk to combine.
+
+  Add the egg, water, and oil until it reaches the consistency of pancake batter.
+
+  Add the chicken to the batter and refrigerate at least 30 minutes.
+
+  Heat oil in a wok or heavy bottom pan to 350˚F (180˚C).
+
+  Gently add the chicken and cook for 5-6 minutes until lightly golden brown.
+
+  Remove the chicken from the pan and transfer to a paper towel-lined plate.
+
+  Set a heavy bottomed pot over medium- high heat and add the oil.
+
+  Once the oil begins to shimmer, add the red pepper flakes, ginger, and garlic, and cook for 30 seconds, stirring constantly.
+
+  Add the sugar and brown sugar, and stir to combine.
+
+  Add in the orange juice and allow the sugars to begin to dissolve in the liquid, stirring occasionally.
+
+  Add in the vinegar and soy sauce, and stir to combine.
+
+  Add the cornstarch and water together and whisk to combine. Add to the pan and stir.
+
+  Continue to cook the sauce until maple syrup consistency is achieved.
+
+  Add in the fried chicken and stir until completely coated in the sauce.
+
+  Top with sesame oil.
+
+  Enjoy!
