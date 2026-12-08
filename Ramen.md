@@ -7,6 +7,7 @@ tags: []
 
 # Instant Ramen
 **By:** danareicher (Dana Moyal Reicher)
+[Instagram](https://www.instagram.com/reel/Dgk31IfMEgw/?bqrl=MTFsZjhub3E2bGw4)
 
 ## Ingredients
 
