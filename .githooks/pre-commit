@@ -1,0 +1,4 @@
+#!/bin/sh
+# Regenerate README before committing
+python generate_readme.py
+git add README.md
