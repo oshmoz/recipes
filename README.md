@@ -94,6 +94,7 @@
 - [Pasta Dough](Pasta%20Dough.md) — pasta
 - [Pasta With Eggs And Cheese](Pasta%20with%20Eggs%20and%20Cheese.md) — pasta
 - [Peppercorn](Peppercorn.md) — sauce
+- [Pickles](Pickles.md)
 - [Pigs In A Blanket](Pigs%20in%20a%20Blanket.md)
 - [Pita Bread](Pita%20Bread.md) — baking
 - [Pizza](Pizza.md) — pizza
@@ -123,6 +124,7 @@
 - [Try!](Try%21.md)
 - [Various Recipes](Various%20Recipes.md)
 - [What'S For Dinner](What%27s%20for%20dinner.md)
+- [{title}](template.md)
 - [אורז](%D7%90%D7%95%D7%A8%D7%96.md)
 - [בולונז בקר ועוף](%D7%91%D7%95%D7%9C%D7%95%D7%A0%D7%96%20%D7%91%D7%A7%D7%A8%20%D7%95%D7%A2%D7%95%D7%A3.md)
 - [בראוניס](%D7%91%D7%A8%D7%90%D7%95%D7%A0%D7%99%D7%A1.md)
