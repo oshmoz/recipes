@@ -1,118 +1,118 @@
 # Recipes
 
-- [Aioli](Aioli.md)
-- [Alfredo](Alfredo.md)
-- [Apple Cake](Apple%20Cake.md)
+- [Aioli](Aioli.md) — sauce
+- [Alfredo](Alfredo.md) — pasta
+- [Apple Cake](Apple%20Cake.md) — cake
 - [Artichokes](Artichokes.md)
-- [Assassina](Assassina.md)
-- [Bagels](Bagels.md)
+- [Assassina](Assassina.md) — pasta
+- [Bagels](Bagels.md) — baking
 - [Baked Sweet Potato Fries](Baked%20Sweet%20Potato%20Fries.md)
-- [BBQ](BBQ.md)
-- [Bolognese](Bolognese.md)
-- [Bolognese Cake](Bolognese%20Cake.md)
+- [Bbq](BBQ.md)
+- [Bolognese](Bolognese.md) — pasta
+- [Bolognese Cake](Bolognese%20Cake.md) — pasta
 - [Borritos](Borritos.md)
 - [Bread](Bread.md)
 - [Brisket](Brisket.md)
-- [Burekas](Burekas.md)
-- [Burnt Basque Cheesecake](Burnt%20Basque%20Cheesecake.md)
+- [Burekas](Burekas.md) — baking
+- [Burnt Basque Cheesecake](Burnt%20Basque%20Cheesecake.md) — cake
 - [Butter](Butter.md)
-- [Cakes](Cakes.md)
+- [Cakes](Cakes.md) — cake
 - [Candied Apples](Candied%20Apples.md)
-- [Cantonese style Scrambled Eggs](Cantonese%20style%20Scrambled%20Eggs.md)
-- [Caramelized Onion and Roasted Garlic Pasta](Caramelized%20Onion%20and%20Roasted%20Garlic%20Pasta.md)
-- [Carbonara](Carbonara.md)
+- [Cantonese Style Scrambled Eggs](Cantonese%20style%20Scrambled%20Eggs.md)
+- [Caramelized Onion And Roasted Garlic Pasta](Caramelized%20Onion%20and%20Roasted%20Garlic%20Pasta.md) — pasta
+- [Carbonara](Carbonara.md) — pasta
 - [Cast Iron](Cast%20Iron.md)
 - [Chalupa Tacos](Chalupa%20Tacos.md)
-- [Chicago Deep Dish Pizza](Chicago%20Deep%20Dish%20Pizza.md)
+- [Chicago Deep Dish Pizza](Chicago%20Deep%20Dish%20Pizza.md) — pizza
 - [Chicken Lemon](Chicken%20Lemon.md)
 - [Chicken Nuggets](Chicken%20Nuggets.md)
 - [Chicken Parmesan](Chicken%20Parmesan.md)
 - [Chicken Satay](Chicken%20Satay.md)
-- [Chicken Sweet-Sour](Chicken%20Sweet-Sour.md)
+- [Chicken Sweet Sour](Chicken%20Sweet-Sour.md)
 - [Chicken Wings](Chicken%20Wings.md)
 - [Chili](Chili.md)
 - [Chocolate Cake](Chocolate%20Cake.md)
 - [Chocolate Chip Cookies](Chocolate%20Chip%20Cookies.md)
 - [Churros](Churros.md)
-- [Cinnamon Rolls](Cinnamon%20Rolls.md)
+- [Cinnamon Rolls](Cinnamon%20Rolls.md) — cake
 - [Cole Slaw](Cole%20Slaw.md)
 - [Deep Fried](Deep%20Fried.md)
-- [Dominican Spaghetti](Dominican%20Spaghetti.md)
+- [Dominican Spaghetti](Dominican%20Spaghetti.md) — pasta
 - [Dubai Chocolate](Dubai%20Chocolate.md)
 - [Dutch Baby](Dutch%20Baby.md)
-- [Easy Carbonara](Easy%20Carbonara.md)
+- [Easy Carbonara](Easy%20Carbonara.md) — pasta
 - [Falafel](Falafel.md)
-- [Fish and Chips](Fish%20and%20Chips.md)
+- [Fish And Chips](Fish%20and%20Chips.md)
 - [Focaccia](Focaccia.md)
 - [French Fries](French%20Fries.md)
 - [French Toast](French%20Toast.md)
 - [Fried Rice](Fried%20Rice.md)
 - [Fries](Fries.md)
 - [Garlic Bread](Garlic%20Bread.md)
-- [General Tso's Chicken](General%20Tso%27s%20Chicken.md)
-- [Gravy](Gravy.md)
+- [General Tso'S Chicken](General%20Tso%27s%20Chicken.md)
+- [Gravy](Gravy.md) — sauce
 - [Grilled Chicken](Grilled%20Chicken.md)
 - [Grilled Peach And Blueberry Crumble](Grilled%20Peach%20And%20Blueberry%20Crumble.md)
-- [Hamburger Buns](Hamburger%20Buns.md)
+- [Hamburger Buns](Hamburger%20Buns.md) — baking
 - [Hamburgers](Hamburgers.md)
 - [Home](Home.md)
-- [Hot Mushroom Pasta](Hot%20Mushroom%20Pasta.md)
+- [Hot Mushroom Pasta](Hot%20Mushroom%20Pasta.md) — pasta
 - [Hummus](Hummus.md)
-- [IKEA meatballs](IKEA%20meatballs.md)
+- [Ikea Meatballs](IKEA%20meatballs.md)
 - [Info](Info.md)
 - [Iraqi Pickles](Iraqi%20Pickles.md)
-- [Khachapuri](Khachapuri.md)
+- [Khachapuri](Khachapuri.md) — baking
 - [Kitchen](Kitchen.md)
-- [Knafeh](Knafeh.md)
+- [Knafeh](Knafeh.md) — cake
 - [Korean Meatballs](Korean%20Meatballs.md)
 - [Kortus Kalacs](Kortus%20Kalacs.md)
-- [Lasagna](Lasagna.md)
+- [Lasagna](Lasagna.md) — pasta
 - [Lemon Creami](Lemon%20Creami.md)
-- [Mac'n'Cheese](Mac%27n%27Cheese.md)
-- [Mac'n'Cheese Sodium Citrate](Mac%27n%27Cheese%20Sodium%20Citrate.md)
-- [Mac'n'Cheese Southern Style](Mac%27n%27Cheese%20Southern%20Style.md)
+- [Mac'N'Cheese](Mac%27n%27Cheese.md) — pasta
+- [Mac'N'Cheese Sodium Citrate](Mac%27n%27Cheese%20Sodium%20Citrate.md) — pasta
+- [Mac'N'Cheese Southern Style](Mac%27n%27Cheese%20Southern%20Style.md) — pasta
 - [Mashed Potatoes](Mashed%20Potatoes.md)
-- [Matzoh Chocolate-Caramel](Matzoh%20Chocolate-Caramel.md)
-- [Mayonnaise](Mayonnaise.md)
+- [Matzoh Chocolate Caramel](Matzoh%20Chocolate-Caramel.md)
+- [Mayonnaise](Mayonnaise.md) — sauce
 - [Meatloaf](Meatloaf.md)
 - [Mexican Shredded Beef](Mexican%20Shredded%20Beef.md)
 - [Mongolian Beef](Mongolian%20Beef.md)
-- [More Pasta](More%20Pasta.md)
+- [More Pasta](More%20Pasta.md) — pasta
 - [Muffins](Muffins.md)
-- [Mushroom Pasta](Mushroom%20Pasta.md)
+- [Mushroom Pasta](Mushroom%20Pasta.md) — pasta
 - [Nachos](Nachos.md)
 - [Nashville Hot Chicken](Nashville%20Hot%20Chicken.md)
 - [Ninja](Ninja.md)
-- [Onion Gravy](Onion%20Gravy.md)
+- [Onion Gravy](Onion%20Gravy.md) — sauce
 - [Orange Chicken](Orange%20Chicken.md)
-- [Oven BBQ Brisket](Oven%20BBQ%20Brisket.md)
-- [Pan Pizza](Pan%20Pizza.md)
-- [Pan Pizza - 1 Hour](Pan%20Pizza%20-%201%20Hour.md)
+- [Oven Bbq Brisket](Oven%20BBQ%20Brisket.md)
+- [Pan Pizza](Pan%20Pizza.md) — pizza
+- [Pan Pizza   1 Hour](Pan%20Pizza%20-%201%20Hour.md) — pizza
 - [Pancakes](Pancakes.md)
 - [Party Wings](Party%20Wings.md)
-- [Pasta al Lemone](Pasta%20al%20Lemone.md)
-- [Pasta Dough](Pasta%20Dough.md)
-- [Pasta with Eggs and Cheese](Pasta%20with%20Eggs%20and%20Cheese.md)
-- [Peppercorn](Peppercorn.md)
-- [Pigs in a Blanket](Pigs%20in%20a%20Blanket.md)
-- [Pita Bread](Pita%20Bread.md)
-- [Pizza](Pizza.md)
-- [Pizza 1 Hour](Pizza%201%20Hour.md)
+- [Pasta Al Lemone](Pasta%20al%20Lemone.md) — pasta
+- [Pasta Dough](Pasta%20Dough.md) — pasta
+- [Pasta With Eggs And Cheese](Pasta%20with%20Eggs%20and%20Cheese.md) — pasta
+- [Peppercorn](Peppercorn.md) — sauce
+- [Pigs In A Blanket](Pigs%20in%20a%20Blanket.md)
+- [Pita Bread](Pita%20Bread.md) — baking
+- [Pizza](Pizza.md) — pizza
+- [Pizza 1 Hour](Pizza%201%20Hour.md) — pizza
 - [Pudding](Pudding.md)
-- [Quick Bolognese](Quick%20Bolognese.md)
+- [Quick Bolognese](Quick%20Bolognese.md) — pasta
 - [Ramen](Ramen.md)
 - [Red Velvet Oreo Lava Cakes](Red%20Velvet%20Oreo%20Lava%20Cakes.md)
 - [Ribs](Ribs.md)
 - [Salted Caramel Popcorn](Salted%20Caramel%20Popcorn.md)
-- [San Francisco-Style Vietnamese American Garlic Noodles](San%20Francisco-Style%20Vietnamese%20American%20Garlic%20Noo.md)
-- [Sardines Pasta](Sardines%20Pasta.md)
+- [San Francisco Style Vietnamese American Garlic Noodles](San%20Francisco-Style%20Vietnamese%20American%20Garlic%20Noodles.md) — pasta
+- [Sardines Pasta](Sardines%20Pasta.md) — pasta
 - [Shawarma](Shawarma.md)
-- [Shepherd's Pie](Shepherd%27s%20Pie.md)
+- [Shepherd'S Pie](Shepherd%27s%20Pie.md)
 - [Shepherds Pie](Shepherds%20Pie.md)
 - [Sloppy Joe](Sloppy%20Joe.md)
 - [Smoked Brisket](Smoked%20Brisket.md)
-- [Spaghetti and Meatballs](Spaghetti%20and%20Meatballs.md)
-- [Spicy Tuna Pasta](Spicy%20Tuna%20Pasta.md)
+- [Spaghetti And Meatballs](Spaghetti%20and%20Meatballs.md) — pasta
+- [Spicy Tuna Pasta](Spicy%20Tuna%20Pasta.md) — pasta
 - [Steaking](Steaking.md)
 - [Sushi](Sushi.md)
 - [Tatbila](Tatbila.md)
@@ -122,7 +122,7 @@
 - [Toum](Toum.md)
 - [Try!](Try%21.md)
 - [Various Recipes](Various%20Recipes.md)
-- [What's for dinner](What%27s%20for%20dinner.md)
+- [What'S For Dinner](What%27s%20for%20dinner.md)
 - [אורז](%D7%90%D7%95%D7%A8%D7%96.md)
 - [בולונז בקר ועוף](%D7%91%D7%95%D7%9C%D7%95%D7%A0%D7%96%20%D7%91%D7%A7%D7%A8%20%D7%95%D7%A2%D7%95%D7%A3.md)
 - [בראוניס](%D7%91%D7%A8%D7%90%D7%95%D7%A0%D7%99%D7%A1.md)
@@ -148,7 +148,7 @@
 - [סלמון בחמאת שום ולימון](%D7%A1%D7%9C%D7%9E%D7%95%D7%9F%20%D7%91%D7%97%D7%9E%D7%90%D7%AA%20%D7%A9%D7%95%D7%9D%20%D7%95%D7%9C%D7%99%D7%9E%D7%95%D7%9F.md)
 - [עוגיות אמסטרדם](%D7%A2%D7%95%D7%92%D7%99%D7%95%D7%AA%20%D7%90%D7%9E%D7%A1%D7%98%D7%A8%D7%93%D7%9D.md)
 - [עוגיות תמרים](%D7%A2%D7%95%D7%92%D7%99%D7%95%D7%AA%20%D7%AA%D7%9E%D7%A8%D7%99%D7%9D.md)
-- [עוגת גבינה](%D7%A2%D7%95%D7%92%D7%AA%20%D7%92%D7%91%D7%99%D7%A0%D7%94.md)
+- [עוגת גבינה](%D7%A2%D7%95%D7%92%D7%AA%20%D7%92%D7%91%D7%99%D7%A0%D7%94.md) — cake
 - [עראייס](%D7%A2%D7%A8%D7%90%D7%99%D7%99%D7%A1.md)
 - [פיקניה](%D7%A4%D7%99%D7%A7%D7%A0%D7%99%D7%94.md)
 - [פסטיזניה](%D7%A4%D7%A1%D7%98%D7%99%D7%96%D7%A0%D7%99%D7%94.md)
