@@ -1,5 +1,11 @@
 <!-- MANUAL -->
-Test
+# My Recipes
+
+A personal collection of recipes stored as Markdown files.
+
+## Setup after cloning
+```bash
+git config core.hooksPath .githooks
 <!-- /MANUAL -->
 
 - [Aioli](Aioli.md) — sauce
