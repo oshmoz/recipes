@@ -1,9 +1,9 @@
 ---
-title: {title}
+title: template
 tags: []
 ---
 
-# {title}
+# template
 
 ### Ingredients
 - 
