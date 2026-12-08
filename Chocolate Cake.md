@@ -1,6 +1,10 @@
+---
+title: Chocolate Cake
+tags: []
+---
+
 # Chocolate Cake
 
-Created: June 20, 2022 10:56 AM
 
 [1](https://www.youtube.com/watch?v=4j2PUwO_puQ)
 

@@ -1,3 +1,8 @@
+---
+title: Party Wings
+tags: []
+---
+
 -2 (4 lb) bags frozen party wings, thawed
 
 Marinade:

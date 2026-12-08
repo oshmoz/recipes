@@ -1,6 +1,10 @@
+---
+title: Cole Slaw
+tags: []
+---
+
 # Cole Slaw
 
-Created: September 11, 2025 1:57 AM
 
 [Kenji](https://youtu.be/7Me9AbpaPC0)
 

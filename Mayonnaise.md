@@ -1,7 +1,10 @@
+---
+title: Mayonnaise
+tags: [sauce]
+---
+
 # Mayonnaise
 
-Created: December 25, 2020 12:07 AM
-Tags: Sauce
 
 Mayonnaise
 

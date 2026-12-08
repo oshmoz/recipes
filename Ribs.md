@@ -1,3 +1,8 @@
+---
+title: Ribs
+tags: []
+---
+
 Ribs Type
 
 - Spare ribs - These come from the lower rib cage, closer to the belly. They are larger, flatter, fattier, and have more connective tissue. They usually need longer cooking but have strong pork flavor and stay juicy.

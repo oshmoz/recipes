@@ -1,3 +1,8 @@
+---
+title: Brisket
+tags: []
+---
+
 ### **1. Trim and season**
 
 Trim the fat to approximately **⅛–¼ inch** and remove thin projections that would overcook. Aim for reasonably even thickness.

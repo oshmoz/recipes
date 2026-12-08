@@ -1,6 +1,10 @@
+---
+title: Nashville Hot Chicken
+tags: []
+---
+
 # Nashville Hot Chicken
 
-Created: December 24, 2020 3:11 PM
 
 Nashville Hot Chicken
 

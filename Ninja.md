@@ -1,6 +1,10 @@
+---
+title: Ninja
+tags: []
+---
+
 # Ninja
 
-Created: March 18, 2023 6:01 AM
 
 [Bread](https://www.youtube.com/watch?v=OvS736i9I30)
 

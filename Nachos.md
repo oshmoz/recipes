@@ -1,6 +1,10 @@
+---
+title: Nachos
+tags: []
+---
+
 # Nachos
 
-Created: December 24, 2020 3:11 PM
 
 [**Babish**](https://www.bingingwithbabish.com/recipes/nachos)
 

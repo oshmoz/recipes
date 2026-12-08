@@ -1,6 +1,10 @@
+---
+title: Chicken Lemon
+tags: []
+---
+
 # Chicken Lemon
 
-Created: September 20, 2021 7:18 AM
 
 Joshua Nuggets
 

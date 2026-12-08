@@ -1,7 +1,10 @@
+---
+title: Assassina
+tags: [pasta]
+---
+
 # Assassina
 
-Created: March 29, 2024 5:50 AM
-Tags: Pasta
 
 [Pasta & Basta](https://youtu.be/pzEUa2rexYw?si=EbTM0cQHRyeu0B8R)
 

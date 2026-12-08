@@ -1,6 +1,10 @@
+---
+title: Baked Sweet Potato Fries
+tags: []
+---
+
 # Baked Sweet Potato Fries
 
-Created: December 24, 2020 3:11 PM
 
 Baked Sweet Potato Fries
 

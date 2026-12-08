@@ -1,7 +1,10 @@
+---
+title: Burnt Basque Cheesecake
+tags: [cake]
+---
+
 # Burnt Basque Cheesecake
 
-Created: April 28, 2022 12:34 PM
-Tags: Cake
 
 [Brian Lagerstrom](https://youtu.be/eW-nF1xEFSA?si=OlZgVuRa87wlxmu1)
 

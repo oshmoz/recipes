@@ -1,7 +1,10 @@
+---
+title: Spicy Tuna Pasta
+tags: [pasta]
+---
+
 # Spicy Tuna Pasta
 
-Created: June 3, 2023 3:24 AM
-Tags: Pasta
 
 - 500g Pasta
 - 4 tbsp olive oil

@@ -1,7 +1,10 @@
+---
+title: Dominican Spaghetti
+tags: [pasta]
+---
+
 # Dominican Spaghetti
 
-Created: February 23, 2024 12:31 AM
-Tags: Pasta
 
 [Tasty](https://youtu.be/AJWdKmF8UiE?si=DV9TsY04R-aU1mGi)
 

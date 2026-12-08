@@ -1,7 +1,10 @@
+---
+title: Caramelized Onion And Roasted Garlic Pasta
+tags: [pasta]
+---
+
 # Caramelized Onion and Roasted Garlic Pasta
 
-Created: January 16, 2023 10:17 AM
-Tags: Pasta
 
 [kiln + kitchen](https://www.kilnandkitchen.com/recipes/caramelized-onion-and-roasted-garlic-pasta)
 

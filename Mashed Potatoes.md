@@ -1,6 +1,10 @@
+---
+title: Mashed Potatoes
+tags: []
+---
+
 # Mashed Potatoes
 
-Created: December 24, 2020 3:11 PM
 
 # Mashed Potatoes
 

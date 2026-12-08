@@ -1,6 +1,10 @@
+---
+title: Chili
+tags: []
+---
+
 # Chili
 
-Created: December 24, 2020 3:11 PM
 
 Sources: [1](https://www.thewholesomedish.com/the-best-classic-chili/), [2](https://www.allrecipes.com/recipe/13423/my-chili/), [3](https://www.allrecipes.com/recipe/244558/beef-bean-and-beer-chili/)
 

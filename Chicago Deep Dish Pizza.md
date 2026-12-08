@@ -1,7 +1,10 @@
+---
+title: Chicago Deep Dish Pizza
+tags: [pizza]
+---
+
 # Chicago Deep Dish Pizza
 
-Created: December 22, 2021 8:15 AM
-Tags: Pizza
 
 [Brian Lagerstrom](https://www.youtube.com/watch?v=89RYM6k0tKA)
 

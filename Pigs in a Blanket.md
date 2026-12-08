@@ -1,6 +1,10 @@
+---
+title: Pigs In A Blanket
+tags: []
+---
+
 # Pigs in a Blanket
 
-Created: December 24, 2020 3:11 PM
 
 Pigs in a Blanket
 

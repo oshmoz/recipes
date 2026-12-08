@@ -1,6 +1,10 @@
+---
+title: Ikea Meatballs
+tags: []
+---
+
 # IKEA meatballs
 
-Created: March 12, 2022 4:57 AM
 
 INGREDIENTS:
 

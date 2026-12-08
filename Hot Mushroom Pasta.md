@@ -1,7 +1,10 @@
+---
+title: Hot Mushroom Pasta
+tags: [pasta]
+---
+
 # Hot Mushroom Pasta
 
-Created: September 27, 2023 11:21 AM
-Tags: Pasta
 
 ### Ingredients
 

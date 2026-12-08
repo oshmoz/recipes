@@ -1,7 +1,10 @@
+---
+title: Mac'N'Cheese Southern Style
+tags: [pasta]
+---
+
 # Mac'n'Cheese Southern Style
 
-Created: April 21, 2022 11:08 AM
-Tags: Pasta
 
 [Tobias Young](https://www.youtube.com/watch?v=12RCZXrk8vg)
 

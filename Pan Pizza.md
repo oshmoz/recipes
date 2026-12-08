@@ -1,7 +1,10 @@
+---
+title: Pan Pizza
+tags: [pizza]
+---
+
 # Pan Pizza
 
-Created: December 24, 2020 3:11 PM
-Tags: Pizza
 
 [Adam Ragusea Pan Pizza](https://www.youtube.com/watch?v=uYxB4QBlrx4)
 

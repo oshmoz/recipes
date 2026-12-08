@@ -1,7 +1,10 @@
+---
+title: Mac'N'Cheese
+tags: [pasta]
+---
+
 # Mac'n'Cheese
 
-Created: December 24, 2020 3:02 PM
-Tags: Pasta
 
 ### Macaroni and Cheese
 

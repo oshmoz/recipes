@@ -1,6 +1,10 @@
+---
+title: Sushi
+tags: []
+---
+
 # Sushi
 
-Created: October 22, 2022 9:48 AM
 
 - 1 cup (240ml) rice vinegar
 - 1 2inch square kombu

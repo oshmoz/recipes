@@ -1,7 +1,10 @@
+---
+title: Easy Carbonara
+tags: [pasta]
+---
+
 # Easy Carbonara
 
-Created: September 17, 2023 11:45 AM
-Tags: Pasta
 
 [Brian Lagerstrom](https://www.youtube.com/watch?v=amJkDvYjOw8)
 

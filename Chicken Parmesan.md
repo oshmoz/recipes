@@ -1,6 +1,10 @@
+---
+title: Chicken Parmesan
+tags: []
+---
+
 # Chicken Parmesan
 
-Created: December 28, 2020 3:26 PM
 
 [Alton Brown](https://altonbrown.com/recipes/chicken-parmesan/)
 

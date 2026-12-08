@@ -1,7 +1,10 @@
+---
+title: Spaghetti And Meatballs
+tags: [pasta]
+---
+
 # Spaghetti and Meatballs
 
-Created: December 24, 2020 3:02 PM
-Tags: Pasta
 
 [Spaghetti and Meatballs](https://tasty.co/recipe/spaghetti-and-meatballs) ([YouTube](https://www.youtube.com/watch?v=gIe2CJYwkj8))
 

@@ -1,6 +1,10 @@
+---
+title: Sloppy Joe
+tags: []
+---
+
 # Sloppy Joe
 
-Created: February 25, 2021 10:19 AM
 
 [Adam Ragusea](https://www.youtube.com/watch?v=X_IOv-583OA)
 

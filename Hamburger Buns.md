@@ -1,7 +1,10 @@
+---
+title: Hamburger Buns
+tags: [baking]
+---
+
 # Hamburger Buns
 
-Created: December 24, 2020 3:11 PM
-Tags: Baking
 
 [Weissman](https://www.youtube.com/watch?v=gTGSUYMu6Ns)
 

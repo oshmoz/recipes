@@ -1,7 +1,10 @@
+---
+title: Alfredo
+tags: [pasta]
+---
+
 # Alfredo
 
-Created: December 24, 2020 3:01 PM
-Tags: Pasta
 
 Alfredo
 

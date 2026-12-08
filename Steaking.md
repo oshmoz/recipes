@@ -1,3 +1,8 @@
+---
+title: Steaking
+tags: []
+---
+
 Target: **130°F**
 
 <u>Refrigerated</u>

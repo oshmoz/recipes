@@ -1,6 +1,10 @@
+---
+title: Fish And Chips
+tags: []
+---
+
 # Fish and Chips
 
-Created: January 5, 2022 3:18 PM
 
 [Not another cooking show](https://www.youtube.com/watch?v=5NL1vB10wM4)
 

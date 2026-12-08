@@ -1,6 +1,10 @@
+---
+title: General Tso'S Chicken
+tags: []
+---
+
 # General Tso's Chicken
 
-Created: December 24, 2020 3:11 PM
 
 General Tso’s Chicken
 

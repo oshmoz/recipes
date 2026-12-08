@@ -1,6 +1,10 @@
+---
+title: French Fries
+tags: []
+---
+
 # French Fries
 
-Created: May 7, 2024 1:03 AM
 
 [Fresh potatoes through Air Fryer](https://youtu.be/4ZcCnpajNQY?si=ePWsTsPENeXcKW4U)
 

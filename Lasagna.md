@@ -1,7 +1,10 @@
+---
+title: Lasagna
+tags: [pasta]
+---
+
 # Lasagna
 
-Created: December 24, 2020 3:01 PM
-Tags: Pasta
 
 Lasagna
 

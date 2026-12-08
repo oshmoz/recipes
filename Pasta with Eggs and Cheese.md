@@ -1,7 +1,10 @@
+---
+title: Pasta With Eggs And Cheese
+tags: [pasta]
+---
+
 # Pasta with Eggs and Cheese
 
-Created: April 2, 2021 3:56 AM
-Tags: Pasta
 
 [Serious Eats](https://www.seriouseats.com/pasta-cacio-e-uovo-vegetarian-carbonara)
 

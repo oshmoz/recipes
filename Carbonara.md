@@ -1,7 +1,10 @@
+---
+title: Carbonara
+tags: [pasta]
+---
+
 # Carbonara
 
-Created: December 24, 2020 3:01 PM
-Tags: Pasta
 
 [Serious Eats](https://www.seriouseats.com/pasta-carbonara-sauce-recipe)
 

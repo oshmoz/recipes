@@ -1,6 +1,10 @@
+---
+title: What'S For Dinner
+tags: []
+---
+
 # What's for dinner
 
-Created: December 24, 2020 3:11 PM
 
 What’s for dinner
 

@@ -1,6 +1,10 @@
+---
+title: French Toast
+tags: []
+---
+
 # French Toast
 
-Created: June 5, 2022 4:21 AM
 
 [Joshua Weissman](https://www.joshuaweissman.com/post/french-toast)
 

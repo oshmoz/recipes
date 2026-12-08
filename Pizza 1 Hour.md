@@ -1,7 +1,10 @@
+---
+title: Pizza 1 Hour
+tags: [pizza]
+---
+
 # Pizza 1 Hour
 
-Created: September 30, 2021 4:23 PM
-Tags: Pizza
 
 [Lagerstrom](https://www.youtube.com/watch?v=T57vFsL8eAU)
 

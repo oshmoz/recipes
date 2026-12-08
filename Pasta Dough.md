@@ -1,7 +1,10 @@
+---
+title: Pasta Dough
+tags: [pasta]
+---
+
 # Pasta Dough
 
-Created: June 9, 2023 2:21 PM
-Tags: Pasta
 
 - 480g flour
 - 1/2 tsp salt

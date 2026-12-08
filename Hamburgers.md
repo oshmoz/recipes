@@ -1,6 +1,10 @@
+---
+title: Hamburgers
+tags: []
+---
+
 # Hamburgers
 
-Created: December 24, 2020 3:11 PM
 
 Hamburgers
 

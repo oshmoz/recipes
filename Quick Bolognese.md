@@ -1,7 +1,10 @@
+---
+title: Quick Bolognese
+tags: [pasta]
+---
+
 # Quick Bolognese
 
-Created: September 9, 2023 2:20 PM
-Tags: Pasta
 
 [Brian Lagerstrom](https://www.youtube.com/watch?v=vrFQkLyGLzc)
 

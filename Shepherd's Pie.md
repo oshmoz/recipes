@@ -1,6 +1,10 @@
+---
+title: Shepherd'S Pie
+tags: []
+---
+
 # Shepherd's Pie
 
-Created: December 24, 2020 3:11 PM
 
 [Babish](https://www.youtube.com/watch?v=Uj8BC2kcp7A) (and [written](https://basicswithbabish.co/basicsepisodes/shepherdspie))
 

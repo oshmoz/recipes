@@ -1,7 +1,10 @@
+---
+title: Cinnamon Rolls
+tags: [cake]
+---
+
 # Cinnamon Rolls
 
-Created: December 25, 2020 12:06 AM
-Tags: Cake
 
 Cinnamon Rolls
 

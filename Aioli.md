@@ -1,7 +1,10 @@
+---
+title: Aioli
+tags: [sauce]
+---
+
 # Aioli
 
-Created: December 25, 2020 12:07 AM
-Tags: Sauce
 
 Aioli
 

@@ -1,6 +1,10 @@
+---
+title: Chalupa Tacos
+tags: []
+---
+
 # Chalupa Tacos
 
-Created: April 1, 2023 4:00 AM
 
 **Chalupa Shell**:
 

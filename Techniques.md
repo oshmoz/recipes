@@ -1,6 +1,10 @@
+---
+title: Techniques
+tags: []
+---
+
 # Techniques
 
-Created: December 24, 2020 3:11 PM
 
 Techniques
 

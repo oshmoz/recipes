@@ -1,7 +1,10 @@
+---
+title: Pan Pizza   1 Hour
+tags: [pizza]
+---
+
 # Pan Pizza - 1 Hour
 
-Created: September 2, 2022 11:20 AM
-Tags: Pizza
 
 [Brian Lagerstrom](https://www.youtube.com/watch?v=HWG4fF-7eC4&t=378s)
 

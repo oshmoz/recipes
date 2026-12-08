@@ -1,7 +1,10 @@
+---
+title: Mac'N'Cheese Sodium Citrate
+tags: [pasta]
+---
+
 # Mac'n'Cheese Sodium Citrate
 
-Created: December 24, 2020 3:02 PM
-Tags: Pasta
 
 [Adam Ragusea](https://www.youtube.com/watch?v=KcM_MZoJWOo)
 

@@ -1,7 +1,10 @@
+---
+title: Sardines Pasta
+tags: [pasta]
+---
+
 # Sardines Pasta
 
-Created: December 24, 2020 3:02 PM
-Tags: Pasta
 
 Sardines Pasta
 

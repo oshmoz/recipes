@@ -1,7 +1,10 @@
+---
+title: Bolognese Cake
+tags: [pasta]
+---
+
 # Bolognese Cake
 
-Created: December 24, 2020 3:01 PM
-Tags: Pasta
 
 Bolognese Cake
 

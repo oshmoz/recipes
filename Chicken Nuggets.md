@@ -1,6 +1,10 @@
+---
+title: Chicken Nuggets
+tags: []
+---
+
 # Chicken Nuggets
 
-Created: December 24, 2020 3:11 PM
 
 [Joshua Weissman](https://youtu.be/xyuJDMsfew0?si=DLxWQBuB2NF4coJb)
 

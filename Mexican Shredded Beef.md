@@ -1,6 +1,10 @@
+---
+title: Mexican Shredded Beef
+tags: []
+---
+
 # Mexican Shredded Beef
 
-Created: June 24, 2023 10:09 AM
 
 [recipetineats](https://www.recipetineats.com/mexican-shredded-beef-and-tacos/)
 

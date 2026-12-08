@@ -1,7 +1,10 @@
+---
+title: Bagels
+tags: [baking]
+---
+
 # Bagels
 
-Created: December 24, 2020 3:11 PM
-Tags: Baking
 
 Bagels
 

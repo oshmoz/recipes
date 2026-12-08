@@ -1,6 +1,10 @@
+---
+title: Chocolate Chip Cookies
+tags: []
+---
+
 # Chocolate Chip Cookies
 
-Created: December 24, 2020 3:11 PM
 
 Chocolate Chip Cookies
 

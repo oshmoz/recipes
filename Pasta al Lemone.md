@@ -1,7 +1,10 @@
+---
+title: Pasta Al Lemone
+tags: [pasta]
+---
+
 # Pasta al Lemone
 
-Created: July 21, 2021 6:12 AM
-Tags: Pasta
 
 [Babish](https://www.youtube.com/watch?v=I2MfxX0N7dQ&t=317s)
 

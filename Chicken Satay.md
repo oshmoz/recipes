@@ -1,6 +1,10 @@
+---
+title: Chicken Satay
+tags: []
+---
+
 # Chicken Satay
 
-Created: December 24, 2020 3:11 PM
 
 Chicken Satay
 

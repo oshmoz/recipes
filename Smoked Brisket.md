@@ -1,6 +1,10 @@
+---
+title: Smoked Brisket
+tags: []
+---
+
 # Smoked Brisket
 
-Created: October 20, 2024 11:57 AM
 
 [1](https://youtu.be/oWiEG-4WA8E?si=IVmibFwtZCnxY4JI) [2](https://youtu.be/6TSs1crVqWg?si=-hd1-fc_nBTiJLOV) [3](https://youtu.be/mgVU0urgzkc?si=ZYrebs1UREHqOxjF) [4](https://youtu.be/AT0Y728lPdw?si=pKtXCk3gS4AFjqxP) [5](https://youtu.be/GOd3_cG7ccE?si=rCaS-9x1HNXFt6PQ) [6](https://youtu.be/a11fEy_FAeQ?si=_aY9NPvF8AyqTT68)
 

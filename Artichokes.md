@@ -1,6 +1,10 @@
+---
+title: Artichokes
+tags: []
+---
+
 # Artichokes
 
-Created: December 24, 2020 3:11 PM
 
 Artichokes
 

@@ -1,6 +1,10 @@
+---
+title: Pancakes
+tags: []
+---
+
 # Pancakes
 
-Created: December 24, 2020 3:11 PM
 
 [Adam Ragusea](https://www.youtube.com/watch?v=IY5ykPd3coo)
 

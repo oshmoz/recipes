@@ -1,7 +1,10 @@
+---
+title: Pita Bread
+tags: [baking]
+---
+
 # Pita Bread
 
-Created: December 24, 2020 3:11 PM
-Tags: Baking
 
 Pita Bread
 

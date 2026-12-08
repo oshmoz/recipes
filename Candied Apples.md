@@ -1,6 +1,10 @@
+---
+title: Candied Apples
+tags: []
+---
+
 # Candied Apples
 
-Created: August 20, 2022 5:03 AM
 
 ### Ingredients
 

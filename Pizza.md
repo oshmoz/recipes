@@ -1,7 +1,10 @@
+---
+title: Pizza
+tags: [pizza]
+---
+
 # Pizza
 
-Created: December 27, 2020 12:06 PM
-Tags: Pizza
 
 [New York style pizza V2](https://www.youtube.com/watch?v=SDpCzJw2xm4)
 

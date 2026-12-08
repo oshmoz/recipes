@@ -1,7 +1,10 @@
+---
+title: San Francisco Style Vietnamese American Garlic Noodles
+tags: [pasta]
+---
+
 # San Francisco-Style Vietnamese American Garlic Noodles
 
-Created: February 21, 2024 10:25 AM
-Tags: Pasta
 
 [Kenji](https://youtu.be/seY_K4P6rOM?si=bcaovE41mi0Kk4Vn)
 

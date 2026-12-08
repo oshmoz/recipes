@@ -1,6 +1,10 @@
+---
+title: Oven Bbq Brisket
+tags: []
+---
+
 # Oven BBQ Brisket
 
-Created: May 27, 2023 12:50 PM
 
 [Ragusea](https://www.youtube.com/watch?v=AH8S4yuaMLY)
 

@@ -1,3 +1,8 @@
+---
+title: Teamspace Home
+tags: []
+---
+
 # Teamspace Home
 
 Give your colleagues a place to learn about your team, and what you’re working on. Use the + buttons in your left-hand sidebar to add more pages, like process docs or a project roadmap.

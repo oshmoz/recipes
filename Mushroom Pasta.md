@@ -1,7 +1,10 @@
+---
+title: Mushroom Pasta
+tags: [pasta]
+---
+
 # Mushroom Pasta
 
-Created: February 8, 2023 11:34 AM
-Tags: Pasta
 
 - 500g Pasta (Penne)
 - 50g Butter, some olive oil

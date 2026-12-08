@@ -1,6 +1,10 @@
+---
+title: Chicken Sweet Sour
+tags: []
+---
+
 # Chicken Sweet-Sour
 
-Created: September 4, 2021 8:49 AM
 
 [Chicken Sweet-Sour](https://www.mako.co.il/food-recipes/recipes_column-chicken/Recipe-e6f55673e11c921004.htm?Partner=makoApp) [2](https://www.joshuaweissman.com/post/1-dollar-sweet-and-sour-chicken-but-cheaper)
 
