@@ -1,3 +1,7 @@
+<!-- MANUAL -->
+
+<!-- /MANUAL -->
+
 # Recipes
 
 - [Aioli](Aioli.md) — sauce

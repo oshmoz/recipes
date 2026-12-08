@@ -2,6 +2,9 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
+MANUAL_START = "<!-- MANUAL -->"
+MANUAL_END = "<!-- /MANUAL -->"
+
 def extract_frontmatter(content):
     match = re.match(r'^---\s*\n(.*?)\n---\s*\n', content, re.DOTALL)
     if not match:
@@ -25,6 +28,21 @@ def get_title(filename, frontmatter, content):
         return heading.group(1).strip()
     return Path(filename).stem.replace('-', ' ').replace('_', ' ').title()
 
+def get_manual_section():
+    readme = Path('README.md')
+    if not readme.exists():
+        return f"{MANUAL_START}\n\n{MANUAL_END}\n\n"
+    text = readme.read_text(encoding='utf-8')
+    match = re.search(
+        rf"{re.escape(MANUAL_START)}(.*?){re.escape(MANUAL_END)}",
+        text,
+        re.DOTALL
+    )
+    if match:
+        return f"{MANUAL_START}{match.group(1)}{MANUAL_END}\n\n"
+    return f"{MANUAL_START}\n\n{MANUAL_END}\n\n"
+
+# Collect recipes
 recipes = []
 for md_file in Path('.').glob('*.md'):
     if md_file.name.lower() == 'readme.md':
@@ -41,19 +59,21 @@ for md_file in Path('.').glob('*.md'):
         'tags': tags
     })
 
-# Sort alphabetically by generated title (case-insensitive)
 recipes.sort(key=lambda r: r['title'].lower())
 
-# Generate README with properly encoded links
-lines = ['# Recipes\n']
+# Build the generated part
+generated = ['# Recipes\n']
 for r in recipes:
-    # URL-encode the filename so spaces and special characters work in links
     encoded_file = quote(r['file'])
     tag_str = ', '.join(r['tags']) if r['tags'] else ''
     if tag_str:
-        lines.append(f"- [{r['title']}]({encoded_file}) — {tag_str}")
+        generated.append(f"- [{r['title']}]({encoded_file}) — {tag_str}")
     else:
-        lines.append(f"- [{r['title']}]({encoded_file})")
+        generated.append(f"- [{r['title']}]({encoded_file})")
 
-Path('README.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
-print(f"Generated README.md with {len(recipes)} recipes (sorted by title).")
+# Combine manual section + generated list
+manual = get_manual_section()
+final = manual + '\n'.join(generated) + '\n'
+
+Path('README.md').write_text(final, encoding='utf-8')
+print(f"Generated README.md with {len(recipes)} recipes (manual section preserved).")
