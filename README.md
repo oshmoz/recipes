@@ -2,8 +2,6 @@
 Test
 <!-- /MANUAL -->
 
-# Recipes
-
 - [Aioli](Aioli.md) — sauce
 - [Alfredo](Alfredo.md) — pasta
 - [Apple Cake](Apple%20Cake.md) — cake

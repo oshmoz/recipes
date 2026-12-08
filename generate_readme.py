@@ -62,7 +62,7 @@ for md_file in Path('.').glob('*.md'):
 recipes.sort(key=lambda r: r['title'].lower())
 
 # Build the generated part
-generated = ['# Recipes\n']
+generated = []
 for r in recipes:
     encoded_file = quote(r['file'])
     tag_str = ', '.join(r['tags']) if r['tags'] else ''
