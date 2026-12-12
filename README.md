@@ -126,7 +126,6 @@ git config core.hooksPath .githooks
 - [Steaking](Steaking.md)
 - [Sushi](Sushi.md)
 - [Tatbila](Tatbila.md)
-- [Teamspace Home](Teamspace%20Home.md)
 - [Techniques](Techniques.md)
 - [template](template.md)
 - [Tomato Sauce](Tomato%20Sauce.md)
