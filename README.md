@@ -70,6 +70,7 @@ git config core.hooksPath .githooks
 - [Ikea Meatballs](IKEA%20meatballs.md)
 - [Info](Info.md)
 - [Iraqi Pickles](Iraqi%20Pickles.md)
+- [Jachnun](Jachnun.md)
 - [Khachapuri](Khachapuri.md) — baking
 - [Kitchen](Kitchen.md)
 - [Knafeh](Knafeh.md) — cake
