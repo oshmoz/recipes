@@ -3,6 +3,132 @@ title: Ramen
 tags: []
 ---
 
+# Creamy Tantanmen Ramen
+
+- **Servings:** 4
+- **Cooking time:** 45 minutes, excluding egg marination
+- **Flavor profile:** Rich, creamy, nutty and moderately spicy
+
+## Ingredients
+
+### Broth
+
+- 1 liter unsalted chicken stock
+- 1 liter unsweetened soy milk
+- 3 garlic cloves, minced
+- 1 tbsp grated ginger
+- 4 green onions, white parts only, chopped
+- 1 tbsp neutral oil
+
+### Tare (Seasoning Paste)
+
+- 4 tbsp (60 g) toasted sesame paste
+- 2 tbsp (30 g) natural creamy peanut butter
+- 3 tbsp (50 g) red miso paste
+- 2 tbsp soy sauce
+- 2 tbsp mirin
+- 4 tsp rice vinegar
+- 3 tsp chili oil
+
+### Ground Pork
+
+- 1 lb (450 g) ground pork
+- 1 tbsp neutral oil
+- 3 garlic cloves, minced
+- 2 tsp grated ginger
+- 2 tbsp doubanjiang (fermented chili bean paste)
+- 1 tbsp soy sauce
+- 2 tbsp mirin
+
+### Marinated Ramen Eggs (Ajitsuke Tamago)
+
+- 4 eggs
+- 1 cup chicken stock
+- ½ cup soy sauce
+- ¼ cup mirin
+- 1 tbsp vinegar (for boiling)
+
+### Noodles and Toppings
+
+- 600 g fresh or 360 g dried ramen noodles
+- 200 g fresh shiitake mushrooms, sliced
+- 150 g bean sprouts
+- 4 baby bok choy, quartered
+- 2 tbsp butter
+- 4 green onions, green parts only, chopped
+- 2 tsp furikake
+- Shichimi togarashi, to taste
+
+## Instructions
+
+### 1. Marinated Eggs
+
+1. Bring the eggs to room temperature.
+2. Boil for 7 minutes in water with vinegar.
+3. Transfer immediately to an ice bath and peel once cooled.
+4. Combine the chicken stock, soy sauce and mirin.
+5. Submerge the eggs and refrigerate for 4–24 hours.
+
+### 2. Ground Pork
+
+1. Heat the oil over medium-high heat.
+2. Brown the pork thoroughly, breaking it into small pieces.
+3. Reduce the heat, add the garlic and ginger, and sauté
+   for 30 seconds.
+4. Add the doubanjiang, soy sauce and mirin.
+5. Cook for another minute and set aside.
+
+### 3. Broth
+
+1. Sauté the green onion whites, garlic and ginger in oil
+   over medium heat for 1–2 minutes.
+2. Add the chicken stock and simmer for 5–10 minutes.
+3. Add the soy milk and heat until steaming without boiling.
+
+### 4. Tare
+
+1. Whisk together all the tare ingredients until smooth.
+
+### 5. Vegetables
+
+1. Sear the shiitake mushrooms in half the butter until golden.
+2. Sauté the bean sprouts in the remaining butter until
+   thoroughly cooked.
+3. Blanch the bok choy for 30–60 seconds.
+
+### 6. Noodles
+
+1. Cook the noodles according to the package instructions
+   in a separate pot.
+2. Drain thoroughly.
+
+### 7. Assembly
+
+1. Divide the tare equally between four large bowls.
+2. Gradually whisk approximately 500 ml of hot broth into
+   each bowl until smooth and creamy.
+3. Add the noodles, ground pork, mushrooms, bean sprouts,
+   bok choy and halved marinated eggs.
+4. Garnish with green onions, furikake and togarashi.
+5. Serve immediately.
+
+## Notes
+
+- Use unsalted chicken stock and unsweetened soy milk.
+- Do not boil the broth after adding the soy milk.
+- Adjust the soy sauce according to the salinity of the
+  miso and doubanjiang.
+- Adjust the chili oil and togarashi to taste.
+- Use toasted Asian sesame paste rather than regular tahini.
+- The integrated recipe has not yet been tested.
+
+## Sources
+
+- [Dana Moyal Reicher – Instant Ramen](https://www.instagram.com/reel/Dgk31IfMEgw/)
+- [Joshua Weissman – Easy Creamy Ramen (Tantanmen)](https://www.joshuaweissman.com/recipes/easy-creamy-ramen-tantanmen)
+- [Just One Cookbook – Tantanmen](https://www.justonecookbook.com/tantanmen/)
+
+
 # Ramen
 
 # Instant Ramen
