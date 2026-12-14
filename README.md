@@ -45,7 +45,6 @@ git config core.hooksPath .githooks
 - [Churros](Churros.md)
 - [Cinnamon Rolls](Cinnamon%20Rolls.md) — cake
 - [Cole Slaw](Cole%20Slaw.md)
-- [Creamy Tantanmen Ramen](Ramen.md)
 - [Deep Fried](Deep%20Fried.md)
 - [Dominican Spaghetti](Dominican%20Spaghetti.md) — pasta
 - [Dubai Chocolate](Dubai%20Chocolate.md)
@@ -112,6 +111,7 @@ git config core.hooksPath .githooks
 - [Pizza 1 Hour](Pizza%201%20Hour.md) — pizza
 - [Pudding](Pudding.md)
 - [Quick Bolognese](Quick%20Bolognese.md) — pasta
+- [Ramen](Ramen.md)
 - [Red Velvet Oreo Lava Cakes](Red%20Velvet%20Oreo%20Lava%20Cakes.md)
 - [Ribs](Ribs.md)
 - [Salted Caramel Popcorn](Salted%20Caramel%20Popcorn.md)

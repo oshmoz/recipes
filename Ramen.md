@@ -1,4 +1,9 @@
-# Creamy Tantanmen Ramen
+---
+title: Ramen
+tags: []
+---
+
+# Ramen
 
 - **Servings:** 4
 - **Cooking time:** 45 minutes, excluding egg marination
