@@ -1,44 +1,40 @@
----
-title: Ramen
-tags: []
----
-
 # Creamy Tantanmen Ramen
 
 - **Servings:** 4
 - **Cooking time:** 45 minutes, excluding egg marination
-- **Flavor profile:** Rich, creamy, nutty and moderately spicy
+- **Flavor profile:** Rich, silky, savory, moderately nutty
+  and spicy
 
 ## Ingredients
 
 ### Broth
 
 - 1 liter unsalted chicken stock
-- 1 liter unsweetened soy milk
+- 500 ml unsweetened soy milk
+- 200 ml heavy cream
 - 3 garlic cloves, minced
 - 1 tbsp grated ginger
 - 4 green onions, white parts only, chopped
 - 1 tbsp neutral oil
+- 1 tsp (6 g) fine salt
 
 ### Tare (Seasoning Paste)
 
-- 4 tbsp (60 g) toasted sesame paste
-- 2 tbsp (30 g) natural creamy peanut butter
+- 3 tbsp (45 g) toasted sesame paste
 - 3 tbsp (50 g) red miso paste
-- 2 tbsp soy sauce
-- 2 tbsp mirin
-- 4 tsp rice vinegar
-- 3 tsp chili oil
+- 4 tbsp soy sauce
+- 5 tsp rice vinegar
+- 2 tbsp chili oil
+- ½ tsp (2 g) MSG
 
 ### Ground Pork
 
-- 1 lb (450 g) ground pork
-- 1 tbsp neutral oil
-- 3 garlic cloves, minced
-- 2 tsp grated ginger
-- 2 tbsp doubanjiang (fermented chili bean paste)
-- 1 tbsp soy sauce
-- 2 tbsp mirin
+- 2 lb (907 g) ground pork
+- 2 tbsp neutral oil
+- 6 garlic cloves, minced
+- 4 tsp grated ginger
+- 4 tbsp doubanjiang (fermented chili bean paste)
+- 4 tbsp soy sauce
 
 ### Marinated Ramen Eggs (Ajitsuke Tamago)
 
@@ -55,7 +51,7 @@ tags: []
 - 150 g bean sprouts
 - 4 baby bok choy, quartered
 - 2 tbsp butter
-- 4 green onions, green parts only, chopped
+- Green parts of the 4 green onions, chopped
 - 2 tsp furikake
 - Shichimi togarashi, to taste
 
@@ -72,28 +68,35 @@ tags: []
 ### 2. Ground Pork
 
 1. Heat the oil over medium-high heat.
-2. Brown the pork thoroughly, breaking it into small pieces.
-3. Reduce the heat, add the garlic and ginger, and sauté
-   for 30 seconds.
-4. Add the doubanjiang, soy sauce and mirin.
-5. Cook for another minute and set aside.
+2. Brown the pork thoroughly in two batches, breaking it
+   into small pieces.
+3. Return all the pork to the pan and reduce the heat
+   to medium.
+4. Add the garlic and ginger and sauté for 30–60 seconds.
+5. Add the doubanjiang and soy sauce.
+6. Cook for another 1–2 minutes and set aside.
 
 ### 3. Broth
 
 1. Sauté the green onion whites, garlic and ginger in oil
    over medium heat for 1–2 minutes.
-2. Add the chicken stock and simmer for 5–10 minutes.
-3. Add the soy milk and heat until steaming without boiling.
+2. Add the chicken stock and salt.
+3. Simmer for 5–10 minutes.
+4. Add the soy milk and heavy cream.
+5. Heat gently until steaming, without boiling.
 
 ### 4. Tare
 
 1. Whisk together all the tare ingredients until smooth.
+2. Gradually incorporate a few tablespoons of hot broth
+   to loosen the paste and help dissolve the MSG.
 
 ### 5. Vegetables
 
-1. Sear the shiitake mushrooms in half the butter until golden.
-2. Sauté the bean sprouts in the remaining butter until
-   thoroughly cooked.
+1. Sear the shiitake mushrooms in half the butter
+   until golden.
+2. Sauté the bean sprouts in the remaining butter
+   until thoroughly cooked.
 3. Blanch the bok choy for 30–60 seconds.
 
 ### 6. Noodles
@@ -102,25 +105,53 @@ tags: []
    in a separate pot.
 2. Drain thoroughly.
 
-### 7. Assembly
+### 7. Final Seasoning
+
+1. Mix a small sample of broth and tare in approximately
+   the same proportions as the finished ramen
+   (8 parts broth to 1 part tare).
+2. Taste and adjust the salt, chili oil and acidity
+   as necessary.
+3. Make the corresponding adjustments to the full recipe.
+
+### 8. Assembly
 
 1. Divide the tare equally between four large bowls.
-2. Gradually whisk approximately 500 ml of hot broth into
-   each bowl until smooth and creamy.
-3. Add the noodles, ground pork, mushrooms, bean sprouts,
+2. Gradually whisk approximately 425 ml of hot broth
+   into each bowl until smooth and silky.
+3. Divide the noodles between the bowls.
+4. Add the ground pork, mushrooms, bean sprouts,
    bok choy and halved marinated eggs.
-4. Garnish with green onions, furikake and togarashi.
-5. Serve immediately.
+5. Garnish with green onions, furikake and togarashi.
+6. Serve immediately.
 
 ## Notes
 
 - Use unsalted chicken stock and unsweetened soy milk.
-- Do not boil the broth after adding the soy milk.
-- Adjust the soy sauce according to the salinity of the
-  miso and doubanjiang.
-- Adjust the chili oil and togarashi to taste.
+- Do not boil the broth after adding the soy milk
+  and heavy cream.
 - Use toasted Asian sesame paste rather than regular tahini.
-- The integrated recipe has not yet been tested.
+- Adjust the final salinity according to the salt content
+  of the miso, soy sauce and doubanjiang.
+- The recipe provides approximately 450–475 ml of
+  finished broth per serving, depending on evaporation.
+- Each serving contains approximately 227 g of ground pork
+  before cooking.
+
+## Revisions Following First Cooking Trial
+
+- Reduced soy milk from 1 liter to 500 ml.
+- Added 200 ml heavy cream for a richer, silkier broth.
+- Reduced sesame paste from 4 to 3 tbsp.
+- Eliminated peanut butter.
+- Eliminated mirin from the tare and ground pork.
+- Increased rice vinegar from 4 to 5 tsp.
+- Increased soy sauce in the tare from 2 to 4 tbsp.
+- Increased chili oil from 1 to 2 tbsp.
+- Added 6 g salt to the broth.
+- Added 2 g MSG to the tare.
+- Doubled the ground pork and its revised seasonings.
+- Added a final seasoning step before assembly.
 
 ## Sources
 
