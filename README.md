@@ -136,6 +136,7 @@ git config core.hooksPath .githooks
 - [Various Recipes](Various%20Recipes.md)
 - [What'S For Dinner](What%27s%20for%20dinner.md)
 - [אורז](%D7%90%D7%95%D7%A8%D7%96.md)
+- [אסאדו של חורף](%D7%90%D7%A1%D7%90%D7%93%D7%95%20%D7%A9%D7%9C%20%D7%97%D7%95%D7%A8%D7%A3.md) — beef, asado, dinner
 - [בולונז בקר ועוף](%D7%91%D7%95%D7%9C%D7%95%D7%A0%D7%96%20%D7%91%D7%A7%D7%A8%20%D7%95%D7%A2%D7%95%D7%A3.md)
 - [בראוניס](%D7%91%D7%A8%D7%90%D7%95%D7%A0%D7%99%D7%A1.md)
 - [דג מרוקאי](%D7%93%D7%92%20%D7%9E%D7%A8%D7%95%D7%A7%D7%90%D7%99.md)
