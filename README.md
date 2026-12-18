@@ -17,6 +17,7 @@ git config core.hooksPath .githooks
 - [Bagels](Bagels.md) — baking
 - [Baked Sweet Potato Fries](Baked%20Sweet%20Potato%20Fries.md)
 - [Bbq](BBQ.md)
+- [Beef Tips and Gravy](Beef%20Tips%20and%20Gravy.md) — beef, stew, dinner
 - [Bolognese](Bolognese.md) — pasta
 - [Bolognese Cake](Bolognese%20Cake.md) — pasta
 - [Borritos](Borritos.md)
