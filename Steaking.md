@@ -3,6 +3,19 @@ title: Steaking
 tags: []
 ---
 
+### Frozen Steaks - Total time 2 hours
+1. Preheat the oven to 275°F (this produces an actual oven temperature of 250°F in my oven).
+2. Line a rimmed baking sheet with aluminum foil and place a wire rack on top.
+3. Remove the steaks from the freezer, unwrap them, and place them directly on the rack.
+4. Roast the steaks in the oven.
+5. After 45(?) minutes, insert a meat thermometer into the center of the thickest steak and season both sides.
+6. Continue roasting until the internal temperature reaches approximately 110°F. Expect a total cooking time of around 70 minutes. The internal temperature will rise more rapidly once the center has thawed.
+7. Preheat a cast-iron skillet over high heat.
+8. Lightly coat both sides of the steaks with a high-smoke-point oil.
+9. Sear the steaks for approximately 60(?) seconds per side, applying firm, even pressure with a metal spatula to maximize contact with the skillet.
+10. Using tongs, briefly sear the edges and render the fat cap.
+11. Aim for a final internal temperature of 125°F.
+
 Target: **130°F**
 
 <u>Refrigerated</u>
