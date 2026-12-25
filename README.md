@@ -110,6 +110,7 @@ git config core.hooksPath .githooks
 - [Pita Bread](Pita%20Bread.md) — baking
 - [Pizza](Pizza.md) — pizza
 - [Pizza 1 Hour](Pizza%201%20Hour.md) — pizza
+- [Prime Rib](Prime%20Rib.md) — beef, roast, holiday
 - [Pudding](Pudding.md)
 - [Quick Bolognese](Quick%20Bolognese.md) — pasta
 - [Ramen](Ramen.md)
