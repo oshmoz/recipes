@@ -8,7 +8,7 @@ tags: []
 2. Line a rimmed baking sheet with aluminum foil and place a wire rack on top.
 3. Remove the steaks from the freezer, unwrap them, and place them directly on the rack.
 4. Roast the steaks in the oven.
-5. After 45(?) minutes, insert a meat thermometer into the center of the thickest steak and season both sides.
+5. After 75(!?) minutes, insert a meat thermometer into the center of the thickest steak and season both sides.
 6. Continue roasting until the internal temperature reaches approximately 110°F. Expect a total cooking time of around 70 minutes. The internal temperature will rise more rapidly once the center has thawed.
 7. Preheat a cast-iron skillet over high heat.
 8. Lightly coat both sides of the steaks with a high-smoke-point oil.
