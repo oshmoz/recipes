@@ -126,7 +126,7 @@ git config core.hooksPath .githooks
 - [Smoked Brisket](Smoked%20Brisket.md)
 - [Spaghetti And Meatballs](Spaghetti%20and%20Meatballs.md) — pasta
 - [Spicy Tuna Pasta](Spicy%20Tuna%20Pasta.md) — pasta
-- [Steaking](Steaking.md)
+- [Steaking](Steaking.md) — beef, steak
 - [Sushi](Sushi.md)
 - [Tatbila](Tatbila.md)
 - [Techniques](Techniques.md)
