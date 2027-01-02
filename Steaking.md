@@ -1,7 +1,38 @@
 ---
 title: Steaking
-tags: []
+tags: [beef, steak]
 ---
+
+### Frozen Steaks - Reverse Cold Sear - Total time approximately 2 hours
+
+1. Preheat the oven to 275°F (this produces an actual oven temperature of 250°F in my oven).
+2. Line a rimmed baking sheet with aluminum foil and place a wire rack on top.
+3. Unwrap two frozen, boneless, 2-inch-thick ribeyes and place them directly on the rack. Roast uncovered.
+4. After about 60 minutes, season both sides with salt. After 75 minutes, insert a meat probe from the side into the center of each steak, avoiding large pockets of fat.
+5. Transfer each steak to the stovetop as soon as its center reaches **90°F/100°F**. Leave the oven on and keep the rack available.
+6. Ventilate the kitchen. Set the infrared thermometer to °F and start with an emissivity of 0.95 if adjustable. Use the infrared thermometer for the skillet and the meat probes for the steaks.
+7. Pat the steaks thoroughly dry. Place each in a separate cold, dry Tefal nonstick skillet. Do not preheat or add oil.
+8. Set each gas burner to **medium** (roughly 5 out of 10 to start). Keep the flames under the base of each skillet. Cook for 2 minutes.
+9. Flip with silicone-tipped tongs and shift the steak to one side. Immediately scan the newly exposed cooking surface, then a spot beside it. Aim straight down at the dark coating, avoiding the red dot and pools of fat. With a 12:1 thermometer, a distance of 12 inches gives a roughly 1-inch measuring spot.
+10. Cook the second side for 2 minutes. Then flip and reposition every minute, checking each skillet separately. If the center stays pale, move it over a warmer area and briefly press it flat with a silicone spatula.
+11. Once the pan is hot, use **350–375°F (177–191°C)** on the exposed coating beside the steak as a trial range. The area just uncovered may be cooler. Adjust each burner independently using the guide below.
+12. Once both faces are well browned, briefly sear the edges and fat cap if needed. Stop searing sooner if the center reaches **120°F**.
+13. If the crust is ready below 115°F, immediately return that steak to the wire rack in the oven. At 115–119°F, watch the probe for a minute off the heat. If the temperature stalls below 120°F, finish on the rack in the oven.
+14. Remove each steak from the heat at approximately **120°F**. Rest uncovered on a clean rack for 5–10 minutes with the probes in place. Aim for **125°F after resting**. Record the actual temperature rise to refine the pull temperature next time.
+
+#### Gas burner adjustments
+
+| Skillet surface beside the steak | What to do |
+|---|---|
+| Below 325°F | Let the skillet warm up. Keep the flame at or below medium. |
+| 325–349°F | Maintain medium heat while the steak begins to sizzle. |
+| 350–375°F | Maintain a steady sizzle. Ease the flame down if the temperature keeps rising. |
+| 376–400°F | Reduce the flame slightly and check again in 30 seconds. |
+| Above 400°F or visible smoke | Move the skillet off the burner. Lower the flame and resume when the smoke clears and the pan cools into range. |
+
+The Tefal pattern turns solid red at about 356°F (180°C). It gives a rough indication of the center temperature and cannot show how much hotter the pan gets. Avoid high heat.
+
+The 90°F transfer, skillet range and 120°F pull are starting estimates for this adaptation. Carryover varies between steaks.
 
 ### Frozen Steaks - Total time 2 hours
 1. Preheat the oven to 275°F (this produces an actual oven temperature of 250°F in my oven).
